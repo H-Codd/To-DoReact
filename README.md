@@ -21,3 +21,4 @@ Clone the repository and install dependencies:
 git clone https://github.com/H-Codd/To-DoReact
 cd To-DoReact
 npm install
+npm start
